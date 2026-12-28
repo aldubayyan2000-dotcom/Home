@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>منزلي</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f4a38">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="منزلي">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f3;--card:#fff;--ink:#14241e;--mute:#64756d;--line:#dde5e0;--brand:#135c46;--on:#fff;--soft:#e4efe9;--gold:#c8871a;--goldsoft:#fbf0da;--bad:#b23b32}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1613;--card:#16211d;--ink:#e8efeb;--mute:#93a59c;--line:#27352f;--brand:#4fbf98;--on:#06231a;--soft:#1b2e27;--gold:#e5ab48;--goldsoft:#332813;--bad:#ef8178}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1613;--card:#16211d;--ink:#e8efeb;--mute:#93a59c;--line:#27352f;--brand:#4fbf98;--on:#06231a;--soft:#1b2e27;--gold:#e5ab48;--goldsoft:#332813;--bad:#ef8178}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif;padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:Alexandria,"IBM Plex Sans Arabic",sans-serif;line-height:1.4;text-wrap:balance}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0 10px}
+h1{font-size:24px;color:var(--brand)}
+.who{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 14px;font-size:13px;font-weight:600}
+.banner{background:var(--goldsoft);border-radius:12px;padding:10px 14px;font-size:13px;margin-bottom:10px}
+.field{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+textarea.field{min-height:110px;resize:vertical}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:500}
+.chip.on{background:var(--brand);color:var(--on);border-color:var(--brand)}
+.list{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:10px}
+.row{display:flex;align-items:center;gap:10px;padding:12px 14px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.grow{flex:1;min-width:0;text-align:right;overflow-wrap:anywhere}
+.name{font-weight:600}
+.sub{color:var(--mute);font-size:12.5px}
+.note{color:var(--gold);font-size:12.5px;white-space:pre-wrap}
+.num{width:36px;height:36px;flex:none;border-radius:10px;background:var(--soft);color:var(--brand);display:grid;place-items:center;font-family:Alexandria,sans-serif;font-weight:700}
+.btn{background:var(--brand);color:var(--on);border-radius:12px;padding:10px 16px;font-weight:600}
+.btn.ghost{background:var(--soft);color:var(--brand)}
+.btn.sm{padding:6px 12px;font-size:13px;border-radius:10px;flex:none}
+.btn.bad{background:none;color:var(--bad)}
+.btn:disabled{opacity:.5}
+.add{display:flex;gap:8px;margin-top:10px}
+.h2{font-size:15px;margin:18px 2px 0;display:flex;justify-content:space-between;align-items:center}
+.empty{text-align:center;color:var(--mute);padding:42px 16px}
+nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);display:flex;padding:6px 8px calc(6px + env(safe-area-inset-bottom));z-index:5}
+nav button{flex:1;padding:10px 4px;font-weight:600;color:var(--mute);border-radius:12px;font-size:14px}
+nav button.on{background:var(--soft);color:var(--brand)}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-inline-start:6px;border-radius:99px;background:var(--gold);color:#fff;font-size:12px}
+.veil{position:fixed;inset:0;background:#0008;z-index:10;display:flex;align-items:flex-end;justify-content:center}
+.veil[hidden],[hidden]{display:none!important}
+.sheet{background:var(--bg);width:100%;max-width:640px;max-height:90%;overflow-y:auto;border-radius:22px 22px 0 0;padding:18px 16px calc(24px + env(safe-area-inset-bottom))}
+.sheet h2{font-size:20px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:8px}
+label{display:block;font-weight:600;font-size:13px;margin:12px 0 5px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+ol{list-style:none;counter-reset:s}
+ol li{counter-increment:s;display:flex;gap:10px;padding:12px 14px;border-top:1px solid var(--line)}
+ol li:first-child{border-top:0}
+ol li::before{content:counter(s,arabic-indic);font-weight:700;color:var(--gold)}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.toast{position:fixed;left:16px;right:16px;bottom:calc(92px + env(safe-area-inset-bottom));max-width:520px;margin:auto;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 16px;z-index:20;display:flex;justify-content:space-between;gap:10px;font-weight:500}
+.toast button{color:var(--gold);font-weight:700}
+header{margin:0 -16px;padding:calc(20px + env(safe-area-inset-top)) 16px 34px!important;background:linear-gradient(135deg,#0f4a38,#1b6f55);border-radius:0 0 28px 28px}
+header h1{color:#fff;font-size:27px}header p{color:#e9d3a4;font-size:13px}header .who{background:#ffffff1f;border-color:#ffffff40;color:#fff}
+#tools{margin-top:-18px;position:relative}#banner{margin-top:12px}#banner:not([hidden])~#tools{margin-top:0}#tools>.field:first-child{box-shadow:0 6px 18px #0002;border-radius:16px;padding:13px 16px}
+.list,.meal{box-shadow:0 2px 10px #0c2a1c0d}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:10px}
+.meal{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-align:right;display:flex;flex-direction:column}
+.meal .txt{padding:8px 12px 10px}
+.pic{position:relative;aspect-ratio:4/3;width:100%;overflow:hidden;display:block}
+.pic svg,.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic.hero{aspect-ratio:16/10;border-radius:18px;margin:6px 0}
+.ico{width:44px;height:44px;flex:none;border-radius:13px;background:var(--soft);display:grid;place-items:center;font-size:23px;position:relative;overflow:hidden}
+.ico img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.checks{display:flex;gap:14px;flex-wrap:wrap}.checks label{display:flex;gap:6px;align-items:center;margin:0}
+.chips+.chips{padding-top:4px}.stack{display:grid;gap:8px;margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+nav button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;padding:6px 2px;position:relative}
+nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav .badge{position:absolute;top:2px;inset-inline-start:22%}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div><h1>منزلي</h1><p>مطبخكم ومقاضيكم في مكان واحد</p></div><span style="display:flex;gap:6px"><button class="who" data-a="notif" aria-label="الإشعارات">🔔</button><button class="who" data-a="share">مشاركة</button><button class="who" id="who" data-a="who">من أنت؟</button></span></header>
+<div class="banner" id="banner" hidden></div>
+<div id="tools"></div>
+<main id="main"></main>
+</div>
+<nav>
+<button data-tab="meals" class="on"><svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0ZM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4M8 21h8"/></svg>الأكل</button>
+<button data-tab="items"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>أغراض البيت</button>
+<button data-tab="other"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>طلبات أخرى</button>
+<button data-tab="orders"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2ZM9 8h6M9 12h6"/></svg>الطلبات<span class="badge" id="badge" hidden></span></button>
+<button data-tab="ai"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8Z"/></svg>استشارة</button>
+</nav>
+<div class="veil" id="veil" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" hidden role="status"></div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+// [id, name, cat, minutes, ingredients, steps]  (4 أشخاص)
+const MEALS=[
+["m01","كبسة دجاج","رز",75,"دجاجة مقطعة أرباع|٣ أكواب رز بسمتي منقوع|٢ بصل مفروم|٣ طماطم مبشورة|٢ ملعقة كبيرة معجون طماطم|٤ فصوص ثوم|٢ ملعقة كبيرة بهارات كبسة|٢ لومي أسود|عود قرفة و٤ حبات هيل|٣ ملاعق زيت|ملح","حمّر البصل بالزيت ثم أضف الثوم والبهارات الصحيحة.|أضف الدجاج وقلّبه حتى يتغير لونه.|أضف الطماطم والمعجون واللومي وبهارات الكبسة والملح.|غطّه بالماء الحار واطبخه ٣٥ دقيقة، ثم أخرج الدجاج.|اضبط المرق (كوب ونص لكل كوب رز) وأضف الرز.|اتركه يغلي ثم هدّئ النار ٢٥ دقيقة، وحمّر الدجاج بالفرن."],
+["m02","كبسة لحم","رز",150,"١ كيلو لحم غنم|٣ أكواب رز بسمتي|٢ بصل|٣ طماطم|ملعقة معجون طماطم|٢ ملعقة بهارات كبسة|٢ لومي|هيل وقرفة وورق غار|٣ ملاعق سمن|ملح","حمّر البصل بالسمن وأضف اللحم حتى يتحمر.|أضف البهارات والطماطم واللومي.|غطّه بالماء واطبخه حتى يستوي (ساعة ونص تقريباً أو ٤٥ دقيقة بالضغط).|أضف الرز المنقوع على المرق المضبوط.|هدّئ النار ٢٥ دقيقة وقدّمه واللحم فوقه."],
+["m03","مندي دجاج","رز",90,"دجاجتين صغيرة أنصاف|٣ أكواب رز مندي|بصلة|٢ ملعقة بهارات مندي|رشة زعفران|هيل وقرنفل وورق غار|قطعة فحم للتدخين|زيت وملح|فلفل أخضر","تبّل الدجاج بالزيت وبهارات المندي والزعفران ساعة.|حط الرز المسلوق نصف سلقة مع البصل والبهارات بقدر أو صينية.|ضع الدجاج على شبك فوق الرز وغطّه بالقصدير بإحكام.|اخبز على ٢٠٠ لمدة ساعة ثم حمّر الوجه.|ضع الفحم المشتعل مع نقطة زيت وغطّ ١٠ دقائق."],
+["m04","مظبي دجاج","رز",75,"دجاجة مفتوحة من الظهر|٢ ملعقة بهارات مظبي|ملعقة كركم|عصير ليمونة|٣ ملاعق زيت|٢ كوب رز|ملح وفلفل أسود","تبّل الدجاج بالبهارات والليمون والزيت ساعتين.|اشوه على حجر أو شواية بنار متوسطة ٤٥ دقيقة مع التقليب.|اطبخ الرز بمرق أو ماء مع البهارات.|قدّمه مع سلطة حارة."],
+["m05","مضغوط دجاج","رز",60,"دجاجة مقطعة|٣ أكواب رز|بصل وطماطم|فلفل رومي أخضر|ملعقتين بهارات مشكلة|لومي|معجون طماطم|زيت وملح","حمّر البصل والفلفل ثم الدجاج مع البهارات.|أضف الطماطم والمعجون واللومي.|أضف الماء والرز (كوب وربع ماء لكل كوب رز).|اقفل قدر الضغط ٢٥ دقيقة بعد الصفارة."],
+["m06","برياني دجاج","رز",90,"دجاجة مقطعة|٣ أكواب رز بسمتي|كوب زبادي|٣ بصل شرائح|طماطمتين|ملعقة ثوم وزنجبيل|٢ ملعقة بهارات برياني|زعفران بماء ورد|نعناع وكزبرة|زيت وملح","حمّر البصل حتى يصير ذهبي واحتفظ بنصفه.|تبّل الدجاج بالزبادي والبهارات والثوم والزنجبيل.|اطبخ الدجاج مع الطماطم حتى يتسبك.|اسلق الرز ٧٠٪ ثم صفّه.|رتّب الرز فوق الدجاج مع البصل والزعفران والأعشاب.|دمّه على نار هادئة ٢٥ دقيقة."],
+["m07","رز بخاري","رز",75,"دجاجة أو نص كيلو لحم|٣ أكواب رز|٣ جزر مبشور|٢ بصل|ملعقة كمون|ملعقة بهارات بخاري|زبيب (اختياري)|معجون طماطم|زيت وملح","حمّر البصل ثم الدجاج مع الكمون والبهارات.|أضف المعجون والماء واطبخه ٣٠ دقيقة.|أضف الجزر ثم الرز على المرق.|دمّه ٢٥ دقيقة وزيّنه بالزبيب."],
+["m08","سليق طائفي","رز",90,"دجاجة أو لحم|٢ كوب رز مصري|٢ كوب حليب|هيل ومستكة وقرفة|بصلة|٢ ملعقة سمن|ملح","اسلق الدجاج مع البصل والهيل والمستكة.|أضف الرز للمرق واتركه حتى يلين ويتعجن.|أضف الحليب وحرّك حتى يصير قوامه كريمي.|صبّه بالصحن وحط السمن والدجاج المحمّر."],
+["m09","جريش","شعبي",180,"كوبين جريش|دجاجة أو لحم|بصلتين|كوب لبن|كوب حليب|كمون|٣ ملاعق سمن|ملح","انقع الجريش ساعة.|اسلق اللحم ثم أضف الجريش للمرق.|اطبخه على نار هادئة ساعتين مع التحريك.|أضف اللبن والحليب واضرب الخليط.|قدّمه وفوقه البصل المحمّر بالسمن والكمون."],
+["m10","قرصان","شعبي",90,"خبز قرصان يابس|نص كيلو لحم|كوسة وباذنجان وقرع|بصل وطماطم|معجون طماطم|لومي|بهارات مشكلة|زيت وملح","حمّر البصل واللحم مع البهارات.|أضف الطماطم والمعجون واللومي والماء حتى يستوي اللحم.|أضف الخضار واتركها تنضج.|رتّب القرصان بالقدر واسقه بالمرق ١٥ دقيقة."],
+["m11","مرقوق","شعبي",100,"عجينة بر (كوبين دقيق بر)|نص كيلو لحم أو دجاج|قرع وكوسة وباذنجان وجزر|بصل وطماطم|لومي|بهارات|سمن وملح","اعجن البر بالماء والملح واتركه يرتاح.|جهّز إيدام اللحم بالبصل والطماطم والبهارات.|أضف الخضار.|رقّ العجين دوائر رقيقة وأضفها للمرق واحدة واحدة.|اتركه على نار هادئة ٢٠ دقيقة."],
+["m12","مطازيز","شعبي",100,"كوبين دقيق بر|نص كيلو لحم|قرع وكوسة وجزر|بصل وطماطم ومعجون|كمون وكزبرة وبهارات|لومي|سمن وملح","اعجن البر وشكّله أقراص صغيرة.|اطبخ اللحم مع البصل والطماطم والبهارات.|أضف الخضار ثم أقراص العجين.|اطبخه حتى تنضج الأقراص ويتسبك المرق."],
+["m13","مقلقل لحم","خفيف",45,"نص كيلو لحم مقطع صغير|بصلتين|طماطمتين|فلفل حار|ثوم|كمون وكزبرة وفلفل أسود|زيت وملح","حمّر اللحم على نار عالية حتى ينشف ماه.|غطّه واتركه على نار هادئة حتى يلين.|أضف البصل والثوم ثم الطماطم والفلفل.|قدّمه مع خبز حار."],
+["m14","كبدة غنم","خفيف",25,"نص كيلو كبدة طازجة|بصلة|فلفل رومي وحار|ثوم|كمون|عصير ليمون|زيت وملح","قطّع الكبدة ونظفها.|حمّر البصل والفلفل والثوم.|أضف الكبدة على نار عالية ٥–٧ دقائق.|أضف الملح والليمون بالأخير."],
+["m15","شكشوكة","خفيف",20,"٥ بيض|٣ طماطم|بصلة|فلفل أخضر|كمون|زيت وملح","حمّر البصل والفلفل.|أضف الطماطم حتى تذبل.|أضف البيض والملح والكمون وحرّك بخفة."],
+["m16","فول وتميس","خفيف",20,"علبتين فول|طماطم وبصل|ثوم|كمون|ليمون|زيت زيتون أو سمن|خبز تميس","سخّن الفول واهرسه قليلاً.|أضف الثوم والكمون والملح والليمون.|زيّنه بالطماطم والبصل والزيت وقدّمه مع التميس."],
+["m17","عدس","خفيف",45,"كوبين عدس أحمر|بصلة|جزرة|طماطم|٢ فص ثوم|كمون وكركم|سمن وملح","اغسل العدس واسلقه مع الخضار.|اضربه بالخلاط.|أضف الكمون والملح واتركه يغلي.|حمّر الثوم بالسمن وصبّه فوقه."],
+["m18","شوربة حب (كويكر)","خفيف",50,"كوب شوفان|ربع كيلو دجاج أو لحم|بصلة|طماطم ومعجون|لومي|بهارات|ملح","حمّر البصل والدجاج.|أضف الطماطم والمعجون واللومي والماء.|بعد نضج الدجاج أضف الشوفان وحرّك ١٥ دقيقة."],
+["m19","سمبوسة","خفيف",45,"رقائق سمبوسة|نص كيلو لحم مفروم|بصلتين|بقدونس|بهارات مشكلة|ملعقتين دقيق وماء للصق|زيت للقلي","اطبخ اللحم مع البصل والبهارات ثم أضف البقدونس.|احشِ الرقائق على شكل مثلثات والصق الأطراف.|اقلها بزيت حار أو ادهنها واخبزها."],
+["m20","مطبق","خفيف",60,"عجينة مطبق أو رقائق|ربع كيلو لحم مفروم|٤ بيض|كراث وبصل|بهارات وملح|زيت","اطبخ اللحم مع البصل واتركه يبرد.|اخلطه مع البيض والكراث.|افرد العجين رقيق وحط الحشوة واطوه مربع.|حمّره على صاج بالزيت من الجهتين."],
+["m21","معصوب","شعبي",25,"٤ أرغفة خبز بر|٤ موز ناضج|قشطة|عسل|سمن|حبة البركة","قطّع الخبز وافركه ناعم.|اهرس الموز معه مع قليل سمن.|صبّه بصحون وزيّنه بالقشطة والعسل وحبة البركة."],
+["m22","عريكة","شعبي",40,"كوبين دقيق بر|تمر منزوع النوى|سمن|عسل|قشطة|رشة ملح","اعجن البر واخبزه أقراص سميكة على الصاج.|فتّته وهو حار واعجنه مع التمر والسمن.|رتّبه وزيّنه بالقشطة والعسل."],
+["m23","مكرونة باللحم المفروم","خفيف",40,"كيس مكرونة ٥٠٠ جرام|نص كيلو لحم مفروم|بصلة|٣ طماطم|معجون طماطم|ثوم|بهارات وملح|جبن (اختياري)","اسلق المكرونة وصفّها.|اطبخ اللحم مع البصل والثوم.|أضف الطماطم والمعجون والبهارات واتركها تتسبك.|اخلط المكرونة بالصلصة."],
+["m24","صينية دجاج وبطاطس","خفيف",70,"دجاجة مقطعة|٤ بطاطس شرائح|بصل|فلفل رومي|طماطم|ثوم وليمون|بهارات دجاج|زيت وملح","تبّل الدجاج والخضار بالبهارات والثوم والليمون والزيت.|رتّبها بالصينية وأضف نصف كوب ماء.|غطّها واخبزها ٤٥ دقيقة على ٢٠٠.|اكشف الغطاء وحمّرها ١٥ دقيقة."],
+["m25","إيدام بامية ورز أبيض","رز",80,"نص كيلو بامية|نص كيلو لحم|بصلة|ثوم وكزبرة|معجون طماطم وطماطم|٢ كوب رز|ليمون وملح","اسلق اللحم مع البصل حتى يلين.|أضف الطماطم والمعجون ثم البامية.|حمّر الثوم مع الكزبرة وأضفه.|اطبخ الرز الأبيض وقدّمه معها."],
+["m26","ملوخية بالدجاج","رز",60,"ملوخية مفرومة مجمدة|نص دجاجة|ثوم|كزبرة ناشفة|مرق|٢ كوب رز|سمن وليمون","اسلق الدجاج واحتفظ بالمرق.|سخّن المرق وأضف الملوخية بدون ما تغطيها.|حمّر الثوم والكزبرة بالسمن وأضفها.|قدّمها مع الرز والدجاج المحمّر."],
+["m27","شاورما دجاج بالبيت","خفيف",40,"٧٠٠ جرام صدور دجاج شرائح|كوب زبادي|خل وليمون|بهارات شاورما|ثوم|خبز عربي|طحينة أو ثومية|مخلل","تبّل الدجاج بالزبادي والخل والبهارات ساعة.|اطبخه على نار عالية حتى يتحمر.|لفّه بالخبز مع الثومية والمخلل وحمّر اللفائف."],
+["m28","دجاج مقرمش (بروستد)","خفيف",60,"قطع دجاج|كوبين دقيق|نص كوب نشا|كوب لبن|بابريكا وثوم بودرة|ملح وفلفل|بطاطس|زيت للقلي","انقع الدجاج باللبن والملح ساعتين.|اخلط الدقيق والنشا والبهارات.|غطّس القطع مرتين بالدقيق واللبن.|اقلها على نار متوسطة ١٥–١٨ دقيقة.|قدّمها مع البطاطس والثومية."],
+["m29","فتة دجاج","خفيف",50,"نص دجاجة مسلوقة|خبز محمص|كوبين زبادي|طحينة|ثوم|حمص مسلوق|صنوبر أو لوز|سمن","رتّب الخبز المحمص واسقه بقليل مرق.|أضف الحمص والدجاج المفتت.|اخلط الزبادي والطحينة والثوم وصبّه.|زيّنه بالمكسرات المحمرة بالسمن."],
+["m30","مقلوبة","رز",100,"دجاجة أو لحم|٣ أكواب رز|٢ باذنجان|قرنبيط أو بطاطس|بصلة|بهارات مقلوبة وكركم|زيت وملح|لوز","اسلق الدجاج مع البصل والبهارات.|اقلِ أو اشوِ الخضار.|رتّب بالقدر الدجاج ثم الخضار ثم الرز.|صبّ المرق واطبخه ٣٥ دقيقة.|اقلبه بالصينية وزيّنه باللوز."]
+];
+const BASE={
+kitchen:"ملح|سكر|زيت طبخ|زيت زيتون|سمن|قهوة عربية|هيل|زعفران|شاي|قهوة تركية|بهارات كبسة|كمون|فلفل أسود|كركم|كزبرة ناشفة|قرفة|لومي|مكعبات مرق|معجون طماطم|خل|عسل|تمر|خبز|قصدير|ورق زبدة|أكياس حفظ|مناديل مطبخ|سفرة طعام بلاستيك|أكياس نفايات",
+fridge:"حليب|لبن|زبادي|قشطة|جبن شرائح|جبن كريمي|لبنة|بيض|زبدة|دجاج|لحم غنم|لحم مفروم|سمبوسة|خضار مشكلة مجمدة|ملوخية مجمدة|طماطم|خيار|بصل أخضر|بقدونس ونعناع|ليمون|فلفل|كوسة|جزر|موز|تفاح|برتقال|عصير|ماء بارد",
+store:"رز بسمتي|رز مصري|دقيق أبيض|دقيق بر|مكرونة|شوفان|جريش|عدس|حمص|فول معلب|تونة|ذرة معلبة|بصل|ثوم|بطاطس|كرتون ماء|حليب طويل الأجل|حليب مكثف|كاكاو|بسكويت|نودلز|مكسرات|بخور وعود|فحم|مناديل ورقية",
+laundry:"مسحوق غسيل|سائل غسيل ملابس سوداء|منعم أقمشة|مبيض|مزيل بقع|كلور|معطر ملابس|مشابك غسيل|أكياس غسيل ناعم|منظف الغسالة",
+clean:"سائل جلي|إسفنج جلي|ليف سلك|منظف أرضيات|منظف زجاج|منظف حمامات|مطهر|معطر جو|صابون يدين|شامبو|بلسم|صابون استحمام|معجون أسنان|فرش أسنان|ورق حمام|مبيد حشرات|قفازات تنظيف"
+};
+// أوقات الأكلات الأصلية (f فطور، g غداء، a عشاء)
+const T={};MEALS.forEach(m=>T[m[0]]="a");
+"m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 m25 m26 m30".split(" ").forEach(i=>T[i]="ga");
+"m13 m14 m20".split(" ").forEach(i=>T[i]="fa");"m15 m16 m21 m22".split(" ").forEach(i=>T[i]="f");T.m17="ga";
+const KIND={m23:"مكرونة",m24:"صواني"};MEALS.forEach(m=>{if(KIND[m[0]])m[2]=KIND[m[0]]});
+const add=(cat,t,rows)=>rows.forEach(([id,name,min,ing,st])=>{MEALS.push([id,name,cat,min,ing,st]);T[id]=t});
+add("مكرونة","ga",[
+["p01","مكرونة بشاميل",70,"٥٠٠ جرام مكرونة قلم|نص كيلو لحم مفروم|بصلة|معجون طماطم|٣ أكواب حليب|٣ ملاعق دقيق|٢ ملعقة زبدة|جبن موزاريلا|ملح وفلفل","اسلق المكرونة نصف سلقة.|اطبخ اللحم مع البصل والمعجون.|اعمل البشاميل: زبدة ودقيق ثم الحليب مع التحريك.|رتّب طبقة مكرونة ولحم ومكرونة وغطّها بالبشاميل والجبن.|اخبزها ٣٠ دقيقة على ٢٠٠."],
+["p02","مكرونة ألفريدو بالدجاج",35,"فيتوتشيني|صدور دجاج|كريمة طبخ|فطر|ثوم|جبن بارميزان|زبدة|ملح وفلفل","اسلق المكرونة واحتفظ بشوي من مويتها.|حمّر الدجاج ثم الثوم والفطر.|أضف الكريمة والبارميزان.|اخلط المكرونة بالصوص وخففه بماء السلق."],
+["p03","مكرونة بالصلصة الحمراء",30,"مكرونة سباغيتي|٥ طماطم|معجون طماطم|ثوم|بصلة|ريحان وأوريجانو|زيت زيتون|ملح","حمّر البصل والثوم بزيت الزيتون.|أضف الطماطم والمعجون والأعشاب واتركها ٢٠ دقيقة.|اسلق المكرونة واخلطها بالصلصة."],
+["p04","مكرونة وردية بالدجاج",35,"مكرونة بيني|صدور دجاج|صلصة طماطم|كريمة طبخ|ثوم|بصلة|جبن|بهارات إيطالية","حمّر الدجاج مع البصل والثوم.|أضف صلصة الطماطم ثم الكريمة.|اخلطها مع المكرونة المسلوقة ورش الجبن."],
+["p05","لازانيا",90,"رقائق لازانيا|نص كيلو لحم مفروم|صلصة طماطم|بشاميل (حليب ودقيق وزبدة)|موزاريلا|بصلة|ثوم|أوريجانو","اطبخ اللحم مع البصل والثوم والصلصة.|جهّز البشاميل.|رتّب طبقات: صلصة ثم رقائق ثم بشاميل ولحم.|غطّها بالجبن واخبزها ٤٠ دقيقة.|ارتاح ١٠ دقائق قبل التقطيع."],
+["p06","إندومي بالخضار والدجاج",20,"٤ أكياس نودلز|صدر دجاج شرائح|فلفل ألوان|جزر|صويا صوص|ثوم|بصل أخضر","اسلق النودلز دقيقتين وصفّها.|حمّر الدجاج ثم الخضار على نار عالية.|أضف النودلز والصويا وقلّب."],
+["p07","مكرونة بالتونة",25,"مكرونة|علبتين تونة|ذرة|طماطم|زيتون|ثوم|زيت زيتون|ليمون","اسلق المكرونة.|حمّر الثوم ثم أضف الطماطم والتونة.|اخلط الجميع مع الذرة والزيتون والليمون."],
+["p08","شعيرية باللحم المفروم",30,"٢ كوب شعيرية|ربع كيلو لحم مفروم|بصلة|طماطم|بهارات|مرق|ملح","حمّر الشعيرية بقليل زيت.|اطبخ اللحم مع البصل والطماطم.|أضف الشعيرية والمرق وغطّها حتى تنشف."],
+["p09","ماك آند تشيز",35,"مكرونة كوع|٢ كوب حليب|جبن شيدر|زبدة|دقيق|ملح وفلفل أبيض|بقسماط","اسلق المكرونة.|اعمل صوص الزبدة والدقيق والحليب وأذب فيه الجبن.|اخلطها ورش البقسماط وحمّرها بالفرن."],
+["p10","مكرونة بالبيستو والدجاج",30,"مكرونة فوسيلي|صدر دجاج|صلصة بيستو|طماطم كرزية|كريمة (اختياري)|بارميزان","حمّر الدجاج.|اسلق المكرونة.|اخلط الكل مع البيستو والطماطم."]
+]);
+add("صواني","ga",[
+["t01","صينية كفتة بالطحينة",60,"نص كيلو لحم مفروم|بصلة وبقدونس|بطاطس شرائح|نص كوب طحينة|ليمون|ثوم|بهارات","اخلط اللحم مع البصل والبقدونس والبهارات وافرده بالصينية.|اخبزه ٢٠ دقيقة.|رتّب البطاطس وصب صوص الطحينة.|أكمل الخبز ٢٠ دقيقة."],
+["t02","صينية كفتة بالطماطم",60,"لحم مفروم|بصلة|بقدونس|طماطم وبطاطس شرائح|معجون طماطم|بهارات وملح","شكّل الكفتة أصابع.|رتّبها مع الشرائح بالصينية.|صب ماء المعجون فوقها.|غطّها ٣٥ دقيقة ثم حمّرها."],
+["t03","صينية خضار بالدجاج",65,"أفخاذ دجاج|كوسة وباذنجان وجزر|بطاطس|بصل|ثوم|صلصة طماطم|زيت زيتون|زعتر","قطّع الخضار وتبّلها.|رتّب الدجاج فوقها.|صب الصلصة وغطّها ٤٥ دقيقة ثم حمّر."],
+["t04","بطاطس بالبشاميل واللحم",70,"٦ بطاطس|نص كيلو لحم مفروم|بصلة|بشاميل|موزاريلا|ملح وفلفل وجوزة الطيب","اسلق البطاطس وقطّعها.|اطبخ اللحم.|رتّب بطاطس ولحم وبشاميل وجبن.|اخبزها حتى يتحمر الوجه."],
+["t05","مسقعة باللحم",70,"٣ باذنجان|لحم مفروم|فلفل أخضر|صلصة طماطم|ثوم|خل|بهارات","اشوِ شرائح الباذنجان.|اطبخ اللحم مع الثوم.|رتّب طبقات وصب الصلصة.|اخبزها ٣٠ دقيقة."],
+["t06","صينية سمك بالفرن",45,"سمك هامور أو ناجل|طماطم وبصل وفلفل|ثوم وكزبرة|كمون|ليمون|زيت","تبّل السمك بالثوم والكمون والليمون.|رتّب الخضار حوله.|اخبزه ٣٠ دقيقة وقدّمه مع رز صيادية."],
+["t07","صينية دجاج بالكريمة والفطر",55,"صدور دجاج|فطر|كريمة طبخ|بصلة|ثوم|موزاريلا|بهارات","حمّر الدجاج والبصل والفطر.|أضف الكريمة.|صبها بالصينية مع الجبن واخبزها ٢٠ دقيقة."],
+["t08","صينية رز معمر",75,"٢ كوب رز مصري|٣ أكواب حليب|كريمة|قطع دجاج أو لحم|سمن|ملح","حمّر اللحم.|اخلط الرز بالحليب والكريمة والملح.|صبها بصينية مع اللحم والسمن.|اخبزها ساعة حتى يتحمر."],
+["t09","أوصال بالفرن مع خضار",60,"لحم غنم مكعبات|زبادي|بصل وفلفل|طماطم|بهارات مشاوي|ليمون وزيت","تبّل اللحم ٣ ساعات.|شكّله بأسياخ أو بالصينية مع الخضار.|اشوه بحرارة عالية مع التقليب."],
+["t10","صينية فطاير دجاج",90,"٣ أكواب دقيق|خميرة|زبادي وزيت|دجاج مفتت|فلفل وزيتون|جبن|حبة البركة","اعجن العجينة واتركها تختمر.|جهّز الحشوة.|احشِ الكرات ورصها بالصينية.|ادهنها بالبيض واخبزها ٢٠ دقيقة."],
+["t11","بيتزا بيتية",80,"عجينة بيتزا|صلصة طماطم|موزاريلا|فلفل وزيتون وفطر|دجاج أو ببروني بقري|أوريجانو","افرد العجينة.|وزّع الصلصة والجبن والإضافات.|اخبزها على أعلى حرارة ١٢–١٥ دقيقة."],
+["t12","صينية ورق عنب بالريش",180,"ورق عنب|رز مصري|طماطم وبقدونس|ريش غنم|دبس رمان وليمون|بهارات|زيت","جهّز الحشوة ولف الورق.|حط الريش بقاع القدر أو الصينية ورص الورق.|اسقه بماء وليمون ودبس رمان.|اطبخه على نار هادئة ساعتين."]
+]);
+add("رز","g",[
+["g01","صيادية سمك",70,"سمك فيليه أو قطع|٣ أكواب رز|٣ بصل|كمون وبهارات سمك|لومي|زيت وملح","تبّل السمك واقله.|حمّر البصل حتى يغمق.|أضف الماء والبهارات ثم الرز.|دمّه وقدّم السمك فوقه."],
+["g02","رز بالعدس (معدوس)",50,"٢ كوب رز|كوب عدس بني|بصل|كمون|سمن|ملح","اسلق العدس نصف سلقة.|أضف الرز والكمون والماء.|دمّه وزيّنه بالبصل المحمّر."],
+["g03","مجبوس ربيان",50,"نص كيلو ربيان|٣ أكواب رز|بصل وطماطم|ثوم وزنجبيل|بهارات كبسة|لومي|كزبرة","شوّح الربيان مع البهارات وارفعه.|حمّر البصل والطماطم.|أضف الماء والرز.|رجّع الربيان قبل التدميس."],
+["g04","حنيذ لحم",210,"فخذ أو قطع غنم|ملح وفلفل أسود|كمون وكركم|قصدير|٣ أكواب رز|مرق","تبّل اللحم ولفه بالقصدير بإحكام.|اخبزه على ١٧٠ ثلاث ساعات.|اطبخ الرز بالمرق وقدّمه معه."],
+["g05","رز كابلي",100,"لحم أو دجاج|رز بسمتي|جزر|زبيب ولوز|هيل وقرفة|سكر قليل|سمن","اسلق اللحم بالبهارات.|كرمل الجزر مع الزبيب.|اطبخ الرز بالمرق ووزّع الجزر فوقه."]
+]);
+add("شعبي","g",[
+["g06","كوسا محشي",90,"كوسا|رز مصري|لحم مفروم|صلصة طماطم|نعناع|بهارات","قوّر الكوسا.|احشها بخليط الرز واللحم.|اطبخها بصلصة الطماطم ٤٥ دقيقة."],
+["g07","إيدام خضار باللحم",90,"لحم|بطاطس وكوسا وجزر|بصل|طماطم ومعجون|لومي|بهارات","حمّر اللحم والبصل.|أضف الطماطم والماء حتى يلين.|أضف الخضار واتركها تتسبك."]
+]);
+add("خفيف","f",[
+["f01","بيض عيون بالسمن",10,"٤ بيض|سمن|ملح وفلفل وكمون|خبز","سخّن السمن.|اكسر البيض واتركه حتى يتماسك.|رش البهارات."],
+["f02","أومليت بالجبن والخضار",15,"٤ بيض|جبن|فلفل وطماطم|بصل أخضر|زبدة","اخفق البيض.|شوّح الخضار.|صب البيض وأضف الجبن واطوه."],
+["f03","بلاليط",30,"شعيرية|سكر|هيل وزعفران|سمن|٣ بيض","حمّر الشعيرية واسلقها.|أضف السكر والهيل والزعفران.|قدّمها وفوقها بيض مقلي رقيق."],
+["f04","بيض بالطماطم والجبن",15,"بيض|طماطم|جبن|زيت زيتون|زعتر","اطبخ الطماطم.|أضف البيض ثم الجبن وغطّه دقيقتين."],
+["f05","بان كيك",25,"كوب ونص دقيق|بيضة|كوب حليب|ملعقة سكر|بيكنج باودر|زبدة|عسل وفواكه","اخلط المكونات.|صب أقراص على مقلاة هادئة.|اقلبها عند ظهور الفقاعات وزيّنها."],
+["f06","فرنش توست",15,"خبز توست|٢ بيض|حليب|قرفة|زبدة|عسل","اخلط البيض والحليب والقرفة.|غطّس التوست وحمّره بالزبدة."],
+["f07","ساندويتش جبن مشوي",10,"توست|جبن شيدر|زبدة|طماطم","ادهن التوست بالزبدة.|احشه وحمّره من الجهتين."],
+["f08","حمص ومتبل",25,"حمص مسلوق|طحينة|ليمون|ثوم|باذنجان مشوي|زبادي|زيت زيتون","اخلط الحمص مع الطحينة والليمون والثوم.|اهرس الباذنجان مع الطحينة والزبادي.|زيّنها بالزيت."],
+["f09","فلافل",40,"حمص منقوع|بقدونس وكزبرة|بصل وثوم|كمون|زيت للقلي|خبز وطحينة","اطحن الحمص مع الخضرة.|تبّلها وشكّلها أقراص.|اقلها حتى تتحمر."],
+["f10","شوفان بالحليب والتمر",10,"كوب شوفان|٢ كوب حليب|تمر|قرفة|مكسرات","اطبخ الشوفان بالحليب.|زيّنه بالتمر والقرفة والمكسرات."],
+["f11","فطيرة زعتر وجبن",40,"عجينة|زعتر وزيت زيتون|جبن عكاوي أو موزاريلا","افرد العجينة.|وزّع الزعتر أو الجبن.|اخبزها ١٠ دقائق."],
+["f12","خبز رقاق بالعسل والسمن",30,"دقيق بر|ماء وملح|سمن|عسل","اعمل عجينة سائلة.|افردها على صاج حار رقيقة.|ادهنها بالسمن والعسل."]
+]);
+add("خفيف","a",[
+["a01","برجر لحم بيتي",40,"نص كيلو لحم مفروم|خبز برجر|جبن|خس وطماطم|بصل|صوص|بطاطس","شكّل اللحم أقراص وملّحها.|اشوها ٤ دقائق لكل جهة وضع الجبن.|ركّب البرجر وقدّمه مع البطاطس."],
+["a02","تاكو وكساديا دجاج",30,"خبز تورتيلا|دجاج شرائح|فلفل وبصل|جبن|بهارات مكسيكية|زبادي","اطبخ الدجاج مع الخضار.|احشِ التورتيلا مع الجبن.|حمّرها من الجهتين."],
+["a03","سلطة سيزر بالدجاج",25,"خس روماني|صدر دجاج|خبز محمص|بارميزان|صوص سيزر","اشوِ الدجاج.|اخلط الخس بالصوص.|وزّع الدجاج والخبز والجبن."],
+["a04","شوربة خضار بالدجاج",45,"دجاج|جزر وكوسا وبطاطس|بصلة|شعيرية|ملح وفلفل|ليمون","اسلق الدجاج مع البصل.|أضف الخضار ثم الشعيرية."],
+["a05","كباب بالمقلاة",35,"لحم مفروم بدهنه|بصل مصفى|بقدونس|بهارات كباب|خبز وسلطة","اعجن اللحم مع البصل والبهارات.|شكّله أصابع.|حمّره على صاج حار."]
+]);
+const MORE_CATS={spice:["البهارات","🌶️","هيل مطحون|قرنفل|زنجبيل مطحون|فلفل أحمر|بابريكا|بهارات برياني|بهارات مندي|بهارات مشكلة|كاري|سماق|زعتر|أوريجانو|ثوم بودرة|بصل بودرة|ورق غار|حبة البركة|حبة الهيل|جوزة الطيب|فانيليا|ملح ليمون"],
+coffee:["القهوة والشاي","☕","نسكافيه|كبسولات قهوة|شاي أخضر|نعناع ناشف|كرك|مبيض قهوة|سكر بني|محلي دايت|كاكاو للشرب|مناديل ضيافة"],
+cans:["المعلبات والصلصات","🥫","صلصة طماطم|فاصوليا معلبة|فطر معلب|زيتون|مخلل|كاتشب|مايونيز|خردل|صويا صوص|شطة|طحينة|دبس رمان|مربى|زبدة فول سوداني|كريمة معلبة"],
+bakery:["المخبوزات والحلا","🍞","توست|صامولي|خبز برجر|تورتيلا|خميرة|بيكنج باودر|نشا|بقسماط|سكر ناعم|جلي وكاسترد|كريم كراميل|شوكولاتة للطبخ|خلطة كيك"],
+meat:["اللحوم والفريزر","🍗","صدور دجاج|أفخاذ دجاج|ربيان|سمك|برجر مجمد|ناجتس|بطاطس مجمدة|عجينة بف باستري|رقائق سمبوسة|بازلاء مجمدة|آيس كريم|ثلج"],
+veg:["الخضار","🥬","باذنجان|فلفل رومي|فلفل حار|خس|جرجير|كزبرة خضراء|كراث|قرع|بامية|ملفوف|قرنبيط|ليمون أخضر|زنجبيل طازج|فطر طازج|ذرة طازجة"],
+fruit:["الفواكه","🍇","عنب|مانجو|فراولة|بطيخ|شمام|رمان|كيوي|أناناس|خوخ|يوسفي|أفوكادو|رطب"],
+snack:["التسالي","🍫","شيبس|فشار|شوكولاتة|حلاوة طحينية|كيك جاهز|معمول|فستق|تمرية|حلويات ضيافة"],
+drink:["المشروبات","🧃","مشروبات غازية|عصير طازج|ماء ورد|توت مركز|شعير|مياه غازية|لبن شرب"],
+care:["العناية الشخصية","🧴","مزيل عرق|كريم ترطيب|غسول وجه|مناديل مبللة|شفرات حلاقة|معجون حلاقة|خيط أسنان|غسول فم|قطن وأعواد|فوط صحية|عطر"],
+baby:["مستلزمات الأطفال","🍼","حفاضات|حليب أطفال|مناديل أطفال|كريم حفاض|شامبو أطفال|رضاعات|سيريلاك"],
+pharma:["صيدلية البيت","💊","خافض حرارة|لصقات جروح|شاش|معقم|ميزان حرارة|أملاح إماهة|كريم حروق|فيتامين د"],
+home:["متنوع البيت","🏠","بطاريات|لمبات|غراء|لاصق|كبريت وولاعة|معمول بخور|أكواب ورقية|ملاعق بلاستيك|صحون ورقية|كيس مكنسة|فلتر ماء|غاز"]};
+const OLD_MOVE={"هيل":"spice","زعفران":"spice","بهارات كبسة":"spice","كمون":"spice","فلفل أسود":"spice","كركم":"spice","كزبرة ناشفة":"spice","قرفة":"spice","لومي":"spice","قهوة عربية":"coffee","شاي":"coffee","قهوة تركية":"coffee","دجاج":"meat","لحم غنم":"meat","لحم مفروم":"meat","سمبوسة":"meat","خضار مشكلة مجمدة":"meat","ملوخية مجمدة":"meat","طماطم":"veg","خيار":"veg","بصل أخضر":"veg","بقدونس ونعناع":"veg","ليمون":"veg","فلفل":"veg","كوسة":"veg","جزر":"veg","بصل":"veg","ثوم":"veg","بطاطس":"veg","موز":"fruit","تفاح":"fruit","برتقال":"fruit","عصير":"drink","ماء بارد":"drink","كرتون ماء":"drink","بسكويت":"snack","مكسرات":"snack","خبز":"bakery","معجون طماطم":"cans","خل":"cans","عسل":"cans","فول معلب":"cans","تونة":"cans","ذرة معلبة":"cans","حليب مكثف":"cans","بخور وعود":"home","فحم":"home"};
+const EMOJI=[["قهوة|نسكافيه|كبسولات","☕"],["شاي|كرك|نعناع ناشف","🍵"],["زيت زيتون|زيتون","🫒"],["معجون أسنان|فرش|خيط أسنان|غسول فم","🪥"],["معجون حلاقة|شفرات","🪒"],["ملح ليمون|^ملح","🧂"],["سكر|محلي","🍬"],["عسل","🍯"],["ماء ورد","🌹"],["حليب|لبن|كريمة|قشطة|مبيض قهوة|سيريلاك","🥛"],["زبادي|لبنة","🥣"],["جبن","🧀"],["^بيض","🥚"],["زبدة","🧈"],["دجاج|ناجتس","🍗"],["لحم|برجر مجمد","🥩"],["ربيان","🦐"],["سمك|تونة","🐟"],["رز","🍚"],["مكرونة|نودلز","🍝"],["دقيق|شوفان|جريش|نشا","🌾"],["خبز|توست|صامولي|تورتيلا|بقسماط","🍞"],["طماطم|كاتشب","🍅"],["بصل","🧅"],["ثوم","🧄"],["بطاطس","🥔"],["جزر","🥕"],["خيار|كوسة|مخلل","🥒"],["باذنجان","🍆"],["فلفل|شطة|بابريكا","🌶️"],["خس|جرجير|بقدونس|كزبرة|كراث|ملوخية|ملفوف|زعتر|ورق غار","🌿"],["ذرة|فشار","🌽"],["فطر","🍄"],["ليمون|لومي","🍋"],["موز","🍌"],["تفاح","🍎"],["برتقال|يوسفي","🍊"],["عنب","🍇"],["مانجو|خوخ","🥭"],["فراولة|توت","🍓"],["بطيخ","🍉"],["شمام","🍈"],["كيوي","🥝"],["أناناس","🍍"],["أفوكادو","🥑"],["تمر|رطب|معمول$","🌴"],["مناديل|ورق حمام","🧻"],["أكياس|كيس","🛍️"],["إسفنج|ليف","🧽"],["سائل|منظف|مطهر|كلور|مبيض|مزيل بقع","🧴"],["صابون|مسحوق","🧼"],["غسيل|منعم|مشابك|ملابس","🧺"],["قفازات","🧤"],["مبيد","🪳"],["بطاريات","🔋"],["لمبات","💡"],["فحم|غاز|كبريت","🔥"],["ماء|مياه|ثلج","💧"],["آيس كريم","🍨"],["شوكولاتة|كاكاو","🍫"],["بسكويت","🍪"],["كيك","🍰"],["مكسرات|فستق","🥜"]];
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ar=n=>Number(n).toLocaleString("ar-SA",{useGrouping:false});
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const newId=()=>"c"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const store={meals:{},items:{},orders:{},plan:{},settings:{}};
+let db=null,ready=false,tab=ls.get("mz_tab")||"meals",cat="all",mtime="all",mkind="all",me=ls.get("mz_me")||"",open=null,seen=null,assets=true;
+
+/* ---------- البيانات ---------- */
+const CATS={},CICON={kitchen:"🍳",fridge:"🥛",store:"📦",laundry:"🧺",clean:"🧽"};
+Object.assign(CATS,{kitchen:"المطبخ",spice:"",coffee:"",store:"المستودع",cans:"",bakery:"",fridge:"الألبان والثلاجة",meat:"",veg:"",fruit:"",drink:"",snack:"",laundry:"الغسيل",clean:"النظافة",care:"",baby:"",pharma:"",home:""});
+const TIMES={f:"فطور",g:"غداء",a:"عشاء"},KINDS=["رز","مكرونة","صواني","شعبي","خفيف"];
+const baseMeals={};MEALS.forEach(([id,name,c,min,ing,st])=>baseMeals[id]={id,name,cat:c,t:T[id],min,ing:ing.split("|"),steps:st.split("|")});
+const baseItems={},names=new Set();
+const addItem=(id,name,c)=>{baseItems[id]={id,name,cat:c,note:""};names.add(name)};
+Object.entries(BASE).forEach(([c,s])=>s.split("|").forEach((n,i)=>addItem(c+"_"+i,n,OLD_MOVE[n]||c)));
+Object.entries(MORE_CATS).forEach(([c,[title,icon,s]])=>{CATS[c]=title;CICON[c]=icon;s.split("|").forEach((n,i)=>{if(!names.has(n))addItem("x"+c+"_"+i,n,c)})});
+const emoji=x=>(EMOJI.find(([re])=>new RegExp(re).test(x.name))||[0,CICON[x.cat]||"🛒"])[1];
+function merged(base,over){const out={...base};for(const [id,d] of Object.entries(over))out[id]={...base[id],...d,id};return Object.values(out).filter(x=>!x.deleted&&x.name)}
+const meals=()=>merged(baseMeals,store.meals);
+const items=()=>merged(baseItems,store.items);
+const orders=()=>Object.values(store.orders);
+
+async function save(col,id,data){
+  if(!ready){toast("لحظة، جاري تحميل البيانات");return false}
+  const prev=store[col][id];
+  if(data===null)delete store[col][id];else store[col][id]={...data,id};
+  render();
+  try{
+    if(db){const ref=db.doc(col+"/"+id);if(data===null)await ref.delete();else{const {id:_,...body}=data;await ref.set(body)}}
+    else ls.set("mz_"+col,JSON.stringify(store[col]));
+    return true;
+  }catch(e){
+    if(prev)store[col][id]=prev;else delete store[col][id];render();
+    toast(e&&e.code==="permission-denied"?"قاعدة البيانات رافضة. تأكد من قواعد Firestore.":"ما انحفظ. تأكد من النت وحاول مرة ثانية.");
+    return false;
+  }
+}
+
+/* ---------- العرض ---------- */
+const WHO={h:"الزوج",w:"الزوجة"};
+function render(){
+  $("who").textContent=me?WHO[me]:"من أنت؟";
+  document.querySelectorAll("nav [data-tab]").forEach(b=>b.classList.toggle("on",b.dataset.tab===tab));
+  const n=orders().filter(o=>o.status!=="done").length;$("badge").hidden=!n;$("badge").textContent=ar(n);
+  if($("tools").dataset.tab!==tab+(tab==="ai"&&!!aiKey()))tools();else chips();
+  ({meals:renderMeals,items:renderItems,other:renderOther,orders:renderOrders,ai:renderAI}[tab]||renderMeals)();
+  autoPlan();
+}
+function tools(){
+  const t=$("tools");t.dataset.tab=tab+(tab==="ai"&&!!aiKey());
+  if(tab==="meals")t.innerHTML=`<input class="field" id="q" type="search" placeholder="ابحث عن أكلة أو مكوّن" aria-label="بحث"><div class="chips" id="chips"></div><div class="chips" id="chips2"></div>`;
+  else if(tab==="items")t.innerHTML=`<input class="field" id="q" type="search" placeholder="ابحث في كل التصنيفات" aria-label="بحث"><div class="chips" id="chips"></div><form class="add" id="addItem"><input class="field" id="newItem" placeholder="أضف غرض للقائمة" aria-label="غرض جديد" maxlength="80"><button class="btn">إضافة</button></form>`;
+  else if(tab==="other")t.innerHTML=`<form class="stack" id="addOther" style="margin-top:0;box-shadow:0 6px 18px #0002"><h2 class="h2" style="margin:0">اطلب شي مو موجود بالقوائم</h2><input class="field" id="oName" placeholder="وش تحتاج؟" aria-label="اسم الطلب" maxlength="80"><input class="field" id="oQty" placeholder="الكمية (اختياري)" aria-label="الكمية" maxlength="30"><textarea class="field" id="oNote" style="min-height:70px" placeholder="ملاحظة (اختياري)" aria-label="ملاحظة" maxlength="500"></textarea><label style="display:flex;gap:8px;align-items:center;margin:0;font-weight:400"><input type="checkbox" id="oKeep">احفظه كمان في أغراض البيت</label><button class="btn">أرسل الطلب</button></form>`;
+  else if(tab==="ai")t.innerHTML=aiKey()?`<form class="add" id="askForm" style="margin-top:30px"><input class="field" id="askIn" placeholder="اكتب سؤالك" aria-label="سؤالك" maxlength="500"><button class="btn">اسأل</button></form><button class="btn bad sm" data-a="delKey">تغيير المفتاح</button>`:`<form class="add" id="addKey" style="margin-top:30px"><input class="field" id="key" dir="ltr" placeholder="الصق مفتاح الذكاء هنا" aria-label="مفتاح الذكاء" autocomplete="off"><button class="btn">حفظ</button></form>`;
+  else t.innerHTML=`<div style="height:18px"></div><div class="chips" id="chips"></div>`;
+  chips();
+}
+function chips(){
+  const c=$("chips");if(!c||tab==="orders")return;
+  const chip=(a,k,v,cur)=>`<button class="chip ${k===cur?"on":""}" data-a="${a}" data-id="${k}">${v}</button>`;
+  if(tab==="meals"){
+    c.innerHTML=[["all","الكل"],...Object.entries(TIMES)].map(([k,v])=>chip("time",k,v,mtime)).join("");
+    $("chips2").innerHTML=[["all","كل الأنواع"],...KINDS.map(k=>[k,k])].map(([k,v])=>chip("kind",k,v,mkind)).join("");
+  }else{const x=c.scrollLeft;c.innerHTML=[["all","الكل"],...Object.entries(CATS)].map(([k,v])=>chip("cat",k,(CICON[k]||"")+" "+v,cat)).join("");c.scrollLeft=x}
+}
+/* رسمة خاصة لكل أكلة */
+function art(m){
+  let s=0;for(const ch of m.id+m.name)s=(s*31+ch.charCodeAt(0))%99991;
+  const r=()=>(s=(s*75+74)%65537)/65537,n=m.name;
+  const bg={"رز":["#1d5b47","#0f3b2e"],"مكرونة":["#8c3b2a","#5c2219"],"صواني":["#3b4a63","#222d41"],"شعبي":["#7a5424","#4d3314"]}[m.cat]||["#2f6b66","#1b4542"];
+  const dots=(k,cx,cy,rx,ry,col,w,h)=>Array.from({length:k},()=>{const a=r()*6.283,d=Math.sqrt(r()),x=cx+Math.cos(a)*d*rx,y=cy+Math.sin(a)*d*ry;return `<ellipse cx="${x|0}" cy="${y|0}" rx="${w}" ry="${h}" transform="rotate(${r()*180|0} ${x|0} ${y|0})" fill="${col[r()*col.length|0]}"/>`}).join("");
+  const green=["#4f8a3a","#6fa84a"],plate=`<ellipse cx="100" cy="84" rx="72" ry="60" fill="#0004"/><circle cx="100" cy="76" r="64" fill="#f7f4ec"/><circle cx="100" cy="76" r="53" fill="none" stroke="#d9b56a" stroke-width="2"/>`;
+  let f;
+  if(/شوربة|عدس$|^عدس|ملوخية|إيدام|مرقوق/.test(n)){const c=/ملوخية|إيدام/.test(n)?"#5d7a2c":/عدس/.test(n)?"#e0952f":"#c4622d";f=plate+`<circle cx="100" cy="76" r="44" fill="${c}"/>`+dots(14,100,76,32,32,["#e8b45a","#a84a22","#d98236"],6,5)+dots(14,100,76,28,28,green,4,2)}
+  else if(m.cat==="صواني"){const piz=/بيتزا/.test(n);f=(piz?`<circle cx="100" cy="76" r="64" fill="#d99a4a"/><circle cx="100" cy="76" r="55" fill="#b93d24"/><circle cx="100" cy="76" r="51" fill="#f2cd73"/>`:`<rect x="30" y="22" width="140" height="108" rx="16" fill="#1c1f24"/><rect x="39" y="31" width="122" height="90" rx="10" fill="${/بشاميل|كريمة|معمر|فطر/.test(n)?"#ecd08a":/طحينة/.test(n)?"#cdb27a":/ورق عنب/.test(n)?"#6d3a22":/خضار|سمك/.test(n)?"#d0752c":/فطاير/.test(n)?"#e3b364":"#a8402a"}"/>`)+dots(16,100,76,piz?38:48,piz?38:32,/ورق عنب/.test(n)?["#4c6b2d","#5e7f38"]:["#d99a4a","#8a4a24","#e8c066"],11,8)+dots(16,100,76,piz?40:50,piz?40:34,[...green,"#d63f2c","#2f2a26"],4,3)}
+  else if(m.cat==="مكرونة"){const sauce=/ألفريدو|بشاميل|تشيز/.test(n)?"#f3dfa8":/بيستو/.test(n)?"#8fa843":/وردية/.test(n)?"#e58a5c":"#c4452a";f=plate+Array.from({length:42},()=>{const x=68+r()*64,y=44+r()*62;return `<path d="M${x|0} ${y|0}q${r()*24-12|0} ${r()*24-12|0} ${r()*30-15|0} ${r()*10-5|0}" fill="none" stroke="${r()<.5?"#eab84e":"#f4cd6c"}" stroke-width="5" stroke-linecap="round"/>`}).join("")+dots(13,100,76,26,24,[sauce],9,7)+dots(9,100,76,30,28,green,4,2)}
+  else if(m.cat==="رز")f=plate+dots(230,100,76,48,46,["#f2c65c","#f8dc8a","#e9a93a","#fff0c2"],3.4,1.4)+dots(4,100,74,22,20,/سمك|صيادية/.test(n)?["#c98b4a"]:["#9a4f22","#b4662c"],18,12)+dots(14,100,76,40,38,["#d94f30",...green,"#6b2f1c"],3,2);
+  else if(/بيض|شكشوكة|أومليت/.test(n))f=`<circle cx="100" cy="76" r="64" fill="#23262b"/><circle cx="100" cy="76" r="54" fill="${/شكشوكة|طماطم/.test(n)?"#c4452a":"#3a3e45"}"/>`+[[80,60],[123,70],[92,101]].map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="23" ry="20" fill="#fbf7ee"/><circle cx="${x+3}" cy="${y}" r="10" fill="#f4a51c"/>`).join("")+dots(16,100,76,44,44,green,4,2);
+  else if(/بان كيك|توست|رقاق|عريكة|معصوب|فطيرة|مطبق|كساديا|جبن مشوي|برجر|سمبوسة|بلاليط|شوفان/.test(n))f=plate+dots(6,100,78,28,24,["#d99a4a","#c9822f","#e8b866"],24,17)+dots(12,100,74,34,30,/برجر|كساديا|مطبق|سمبوسة/.test(n)?[...green,"#d63f2c"]:["#8a3f12","#f7f0dc","#d63f2c"],5,4);
+  else f=plate+dots(18,100,76,36,34,["#8a4a24","#b4662c","#d99a4a"],10,8)+dots(22,100,76,44,42,[...green,"#d63f2c","#f2c65c"],5,4);
+  return `<svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="150" fill="${bg[1]}"/><circle cx="160" cy="10" r="90" fill="${bg[0]}"/>${f}</svg>`;
+}
+const okId=p=>typeof p==="string"&&/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(p);
+const img=p=>okId(p)?`<img src="${p}" alt="" loading="lazy">`:"";
+const pic=(m,extra="")=>`<span class="pic ${extra}">${art(m)}${img(m.photo)}</span>`;
+function renderMeals(){
+  const q=($("q")?.value||"").trim();
+  const l=meals().filter(m=>(mtime==="all"||String(m.t||"a").includes(mtime))&&(mkind==="all"||m.cat===mkind)&&(!q||m.name.includes(q)||m.ing.join(" ").includes(q)));
+  $("main").innerHTML=(!q&&mtime==="all"&&mkind==="all"?todayCard():"")+(l.length?`<p class="sub" style="margin-top:8px">${ar(l.length)} أكلة</p><div class="grid">${l.map(m=>`<button class="meal" data-a="meal" data-id="${esc(m.id)}">${pic(m)}<span class="txt"><span class="name">${esc(m.name)}</span><br><span class="sub">${m.min?ar(m.min)+" دقيقة · ":""}${esc(m.cat)}</span></span></button>`).join("")}</div>`:`<div class="empty">ما فيه أكلة تطابق اختيارك.</div>`)+`<div class="acts"><button class="btn ghost" data-a="newMeal">أضف أكلة جديدة</button></div>`;
+}
+const itemRow=x=>{const o=store.orders[x.id],on=o&&o.status!=="done";return `<div class="row"><span class="ico">${emoji(x)}${img(x.photo)}</span><button class="grow" data-a="item" data-id="${esc(x.id)}" aria-label="تعديل ${esc(x.name)}"><span class="name">${esc(x.name)}</span>${x.note?`<br><span class="note">${esc(x.note)}</span>`:""}</button><button class="btn sm ${on?"":"ghost"}" data-a="ask" data-id="${esc(x.id)}">${on?"مطلوب ✓":"اطلب"}</button></div>`};
+function renderItems(){
+  const q=($("q")?.value||"").trim(),all=items();
+  const l=all.filter(x=>q?(x.name.includes(q)||String(x.note||"").includes(q)):(cat==="all"||x.cat===cat));
+  const gone=Object.values(store.items).filter(x=>x.deleted&&baseItems[x.id]&&(cat==="all"||(x.cat||baseItems[x.id].cat)===cat)).length;
+  const groups=Object.entries(CATS).map(([k,v])=>[k,v,l.filter(x=>(CATS[x.cat]?x.cat:"home")===k)]).filter(g=>g[2].length);
+  $("main").innerHTML=(groups.length?groups.map(([k,v,g])=>`<h2 class="h2"><span>${CICON[k]||""} ${v}</span><span class="sub">${ar(g.length)}</span></h2><div class="list">${g.map(itemRow).join("")}</div>`).join("")+`<p class="sub" style="margin-top:8px">اضغط على اسم الغرض للملاحظة أو الصورة أو الحذف.</p>`:`<div class="empty">${q?"ما لقينا هذا الغرض.":"القسم فاضي. أضف أول غرض من فوق."}${q?`<div class="acts" style="justify-content:center"><button class="btn" data-a="askNew">اطلبه كطلب آخر</button></div>`:""}</div>`)+(gone&&!q?`<div class="acts"><button class="btn ghost sm" data-a="restore">استرجاع المحذوف (${ar(gone)})</button></div>`:"");
+}
+const ST={new:["طلبات جديدة","بجيبه"],buying:["جاري الشراء","وصل"],done:["تم",""]};
+function orderGroups(all){
+  return Object.entries(ST).map(([k,[title,next]])=>{const l=all.filter(o=>o.status===k);if(!l.length)return"";
+    return `<h2 class="h2">${title} (${ar(l.length)})${k==="done"&&tab==="orders"?`<button class="btn sm ghost" data-a="clear">مسح المنتهي</button>`:""}</h2><div class="list">${l.map(o=>{const base=items().find(i=>i.id===o.id);return `<div class="row"><span class="ico">${emoji(base||{name:o.name,cat:""})}${img(base?.photo)}</span><button class="grow" data-a="order" data-id="${esc(o.id)}"><span class="name" style="${k==="done"?"text-decoration:line-through;opacity:.6":""}">${esc(o.name)}${o.qty?" × "+esc(o.qty):""}</span><br><span class="sub">${o.by?"من "+esc(WHO[o.by]||"")+" · ":""}${new Date(o.at).toLocaleString("ar-SA-u-ca-gregory",{weekday:"short",hour:"numeric",minute:"2-digit"})}</span>${o.note?`<br><span class="note">${esc(o.note)}</span>`:""}</button>${next?`<button class="btn sm ${k==="buying"?"":"ghost"}" data-a="next" data-id="${esc(o.id)}">${next}</button>`:""}</div>`}).join("")}</div>`}).join("");
+}
+const sorted=()=>orders().sort((a,b)=>b.at-a.at);
+function renderOther(){$("main").innerHTML=orderGroups(sorted().filter(o=>o.other))||`<div class="empty">طلباتك الأخرى تظهر هنا وفي «الطلبات».</div>`}
+
+/* ---------- النوافذ ---------- */
+function sheet(state,html){open=state;$("sheet").innerHTML=html;$("veil").hidden=false;$("sheet").scrollTop=0}
+function close(){open=null;$("veil").hidden=true}
+const head=t=>`<div class="top"><h2>${t}</h2><button class="btn sm ghost" data-a="close">إغلاق</button></div>`;
+const searchLink=x=>x.name?`<a class="btn ghost sm" style="display:inline-block;text-decoration:none;margin-top:12px" target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(x.name)}">ابحث عن صورة في قوقل</a>`:"";
+const photoField=x=>assets?`${searchLink(x)}<label for="fPhoto">صورة من جوالك</label><input class="field" type="file" id="fPhoto" accept="image/*">${x.photo?`<label style="display:flex;gap:6px;align-items:center;font-weight:400"><input type="checkbox" id="fNoPhoto">إزالة الصورة الحالية</label>`:""}`:"";
+async function readPhoto(old){
+  if($("fNoPhoto")?.checked)old="";
+  const f=$("fPhoto")?.files[0];if(!f||!assets)return old||"";
+  toast("جاري رفع الصورة...");
+  const url=URL.createObjectURL(f);
+  try{
+    const im=new Image();im.src=url;await im.decode();
+    const k=Math.min(1,600/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+    let q=.75,d=c.toDataURL("image/jpeg",q);while(d.length>150000&&q>.3){q-=.1;d=c.toDataURL("image/jpeg",q)}
+    return d;
+  }catch(e){toast("ما انرفعت الصورة. جرّب صورة ثانية.");return null}finally{URL.revokeObjectURL(url)}
+}
+function viewMeal(id){
+  const m=meals().find(x=>x.id===id);if(!m)return;
+  sheet({t:"meal",id},head(esc(m.name))+pic(m,"hero")+`<p class="sub">${m.min?ar(m.min)+" دقيقة · ":""}تكفي ٤ أشخاص</p><h3 class="h2">المقادير</h3><p class="sub">علّم على الناقص عندك ثم أرسله للطلبات.</p><div class="list">${m.ing.map((x,i)=>`<label class="row" style="margin:0;font-weight:400;font-size:15px"><input type="checkbox" id="ing${i}" value="${esc(x)}"><span class="grow">${esc(x)}</span></label>`).join("")}</div><div class="acts"><button class="btn" data-a="sendIng" data-id="${esc(id)}">أرسل المحدد للطلبات</button></div><h3 class="h2">طريقة التحضير</h3><ol class="list">${m.steps.map(s=>`<li><span>${esc(s)}</span></li>`).join("")}</ol><div class="acts"><button class="btn ghost" data-a="editMeal" data-id="${esc(id)}">تعديل الوصفة</button></div>`);
+}
+function editMeal(id){
+  const m=id?meals().find(x=>x.id===id):{name:"",cat:"خفيف",t:"a",min:30,ing:[],steps:[]};if(!m)return;
+  sheet({t:"editMeal",id},head(id?"تعديل الوصفة":"أكلة جديدة")+`<label for="fName">اسم الأكلة</label><input class="field" id="fName" value="${esc(m.name)}" maxlength="80"><label>وقتها</label><div class="checks">${Object.entries(TIMES).map(([k,v])=>`<label><input type="checkbox" id="t_${k}" ${String(m.t||"a").includes(k)?"checked":""}>${v}</label>`).join("")}</div><label for="fCat">النوع</label><select class="field" id="fCat">${KINDS.map(c=>`<option ${c===m.cat?"selected":""}>${c}</option>`).join("")}</select>${photoField(m)}<label for="fMin">الوقت بالدقائق</label><input class="field" id="fMin" type="number" min="0" value="${esc(m.min)}"><label for="fIng">المقادير (كل واحد بسطر)</label><textarea class="field" id="fIng">${esc(m.ing.join("\n"))}</textarea><label for="fSteps">الطريقة (كل خطوة بسطر)</label><textarea class="field" id="fSteps">${esc(m.steps.join("\n"))}</textarea><div class="acts"><button class="btn" data-a="saveMeal">حفظ</button>${id&&baseMeals[id]&&store.meals[id]?`<button class="btn ghost" data-a="resetMeal" data-id="${esc(id)}">رجّع الوصفة الأصلية</button>`:""}${id?`<button class="btn bad" data-a="delMeal" data-id="${esc(id)}">حذف الأكلة</button>`:""}</div>`);
+}
+function editItem(id){
+  const x=items().find(i=>i.id===id);if(!x)return;
+  sheet({t:"item",id},head("تعديل الغرض")+`<label for="fName">الاسم</label><input class="field" id="fName" value="${esc(x.name)}" maxlength="80"><label for="fNote">ملاحظة أو تعليق</label><textarea class="field" id="fNote" placeholder="مثال: النوع الكبير، ماركة معينة" maxlength="500">${esc(x.note)}</textarea>${photoField(x)}<label for="fCat">القسم</label><select class="field" id="fCat">${Object.entries(CATS).map(([k,v])=>`<option value="${k}" ${k===x.cat?"selected":""}>${v}</option>`).join("")}</select><div class="acts"><button class="btn" data-a="saveItem">حفظ</button><button class="btn bad" data-a="delItem" data-id="${esc(id)}">حذف من القائمة</button></div>`);
+}
+function editOrder(id){
+  const o=store.orders[id];if(!o)return;
+  sheet({t:"order",id},head(esc(o.name))+`<label for="fQty">الكمية</label><input class="field" id="fQty" value="${esc(o.qty)}" placeholder="مثال: ٢ كرتون" maxlength="30"><label for="fSec">قسم السوق</label><select class="field" id="fSec">${Object.entries(SECTIONS).map(([k,v])=>`<option value="${k}" ${k===secOf(o)?"selected":""}>${v}</option>`).join("")}</select><label for="fNote">ملاحظة</label><textarea class="field" id="fNote" maxlength="500">${esc(o.note)}</textarea><div class="acts"><button class="btn" data-a="saveOrder">حفظ</button><button class="btn bad" data-a="delOrder" data-id="${esc(id)}">إلغاء الطلب</button></div>`);
+}
+function whoSheet(){sheet({t:"who"},head("من يستخدم هذا الجهاز؟")+`<p class="sub">يظهر اسمك على طلباتك، ويجيك تنبيه بطلبات الطرف الثاني.</p><div class="acts"><button class="btn" data-a="setWho" data-id="h">الزوج</button><button class="btn" data-a="setWho" data-id="w">الزوجة</button></div>`)}
+
+/* ---------- الأفعال ---------- */
+let tt;
+function toast(msg,label,fn){
+  const t=$("toast");t.innerHTML=`<span>${esc(msg)}</span>${label?`<button>${esc(label)}</button>`:""}`;t.hidden=false;
+  if(label)t.querySelector("button").onclick=()=>{t.hidden=true;fn()};
+  clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,5000);
+}
+const order=(id,name,extra={})=>save("orders",id,{name,qty:"",note:"",by:me,status:"new",at:Date.now(),...extra});
+const val=i=>$(i).value.trim();
+const lines=i=>val(i).split("\n").map(s=>s.trim()).filter(Boolean);
+const A={
+  close, who:whoSheet,
+  setWho(id){me=id;ls.set("mz_me",id);close();render();if(notifState()==="default")notifSheet()},
+  cat(id){cat=id;if($("q"))$("q").value="";render()},time(id){mtime=id;render()},kind(id){mkind=id;render()},
+  async askNew(){const n=$("q").value.trim();if(n&&await order(newId(),n,{other:true}))toast("انطلب: "+n)},
+  meal:viewMeal, editMeal, newMeal(){editMeal(null)}, item:editItem, order:editOrder,
+  async ask(id){
+    const x=items().find(i=>i.id===id),o=store.orders[id];
+    if(o&&o.status!=="done"){if(await save("orders",id,null))toast("انلغى طلب "+x.name,"تراجع",()=>save("orders",id,o));return}
+    if(await order(id,x.name,{note:x.note||""}))toast("انطلب: "+x.name,"أضف كمية",()=>editOrder(id));
+  },
+  async sendIng(mid){
+    const m=meals().find(x=>x.id===mid),sel=[...$("sheet").querySelectorAll("input:checked")].map(c=>c.value);
+    if(!sel.length){toast("علّم على مقدار واحد على الأقل");return}
+    close();let n=0;for(const s of sel){if(await order(newId(),s,{note:"لأكلة "+m.name}))n++;else break}
+    if(n)toast("انرسلت "+ar(n)+" أغراض للطلبات");
+  },
+  async saveMeal(){
+    const id=open.id||newId(),name=val("fName");if(!name){toast("اكتب اسم الأكلة");return}
+    const t=Object.keys(TIMES).filter(k=>$("t_"+k).checked).join("")||"a";
+    const d={name,cat:val("fCat"),t,min:Number(val("fMin"))||0,ing:lines("fIng"),steps:lines("fSteps")};
+    const photo=await readPhoto(meals().find(m=>m.id===id)?.photo);if(photo===null)return;
+    if(await save("meals",id,{...d,photo})){viewMeal(id);toast("انحفظت الوصفة")}
+  },
+  async resetMeal(id){if(await save("meals",id,null))viewMeal(id)},
+  async delMeal(id){const old=store.meals[id];close();if(await save("meals",id,{...(old||baseMeals[id]),deleted:true}))toast("انحذفت الأكلة","تراجع",()=>save("meals",id,old||null))},
+  async saveItem(){
+    const id=open.id,name=val("fName");if(!name){toast("اكتب اسم الغرض");return}
+    const note=val("fNote"),o=store.orders[id];
+    const c=val("fCat"),photo=await readPhoto(items().find(i=>i.id===id)?.photo);if(photo===null)return;
+    const d={name,note,cat:c,photo};close();
+    if(await save("items",id,d)&&o&&o.status!=="done")save("orders",id,{...o,name,note});
+  },
+  async delItem(id){const old=store.items[id],x=items().find(i=>i.id===id);close();if(await save("items",id,{name:x.name,note:x.note||"",cat:x.cat,photo:x.photo||"",deleted:true}))toast("انحذف "+x.name,"تراجع",()=>save("items",id,old||null))},
+  async restore(){for(const x of Object.values(store.items))if(x.deleted&&baseItems[x.id]&&(cat==="all"||(x.cat||baseItems[x.id].cat)===cat))if(!await save("items",x.id,{name:x.name,note:x.note||"",cat:x.cat,photo:x.photo||""}))break},
+  next(id){const o=store.orders[id];save("orders",id,{...o,status:o.status==="new"?"buying":"done"})},
+  saveOrder(){const o=store.orders[open.id];if(o){const d={...o,qty:val("fQty"),note:val("fNote"),sec:val("fSec")};const id=open.id;close();save("orders",id,d)}else close()},
+  delOrder(id){close();save("orders",id,null)},
+  async clear(){for(const o of orders().filter(o=>o.status==="done"))if(!await save("orders",o.id,null))break}
+};
+document.addEventListener("click",e=>{
+  if(e.target===$("veil")){close();return}
+  const t=e.target.closest("[data-tab]");if(t&&t.closest("nav")){tab=t.dataset.tab;ls.set("mz_tab",tab);render();window.scrollTo(0,0);return}
+  const b=e.target.closest("[data-a]");if(b)A[b.dataset.a](b.dataset.id);
+});
+document.addEventListener("input",e=>{if(e.target.id==="q")render()});
+document.addEventListener("error",e=>{if(e.target.tagName==="IMG")e.target.remove()},true);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+document.addEventListener("submit",async e=>{
+  e.preventDefault();
+  if(e.target.id==="addOther"){
+    const name=val("oName");if(!name){toast("اكتب وش تحتاج");return}
+    const qty=val("oQty"),note=val("oNote"),keep=$("oKeep").checked,id=newId(),form=e.target;
+    if(!ready){toast("لحظة، جاري تحميل البيانات");return}
+    form.reset();
+    if(await order(id,name,{qty,note,other:true})){toast("انرسل الطلب: "+name);if(keep)await save("items",id,{name,note,cat:"home"})}
+    else{$("oName").value=name;$("oQty").value=qty;$("oNote").value=note}
+    return;
+  }
+  if(e.target.id!=="addItem")return;
+  const inp=$("newItem"),name=inp.value.trim();if(!name)return;
+  inp.value="";
+  const c=cat==="all"?"home":cat;
+  if(await save("items",newId(),{name,note:"",cat:c}))toast("انضاف في "+CATS[c]);else inp.value=name;
+});
+
+/* ---------- المزامنة ---------- */
+function notify(){
+  const now=new Set(orders().filter(o=>o.status==="new").map(o=>o.id+":"+o.at));
+  if(seen){const fresh=orders().filter(o=>o.status==="new"&&!seen.has(o.id+":"+o.at)&&o.by!==me);
+    if(fresh.length){const msg="طلب جديد: "+fresh.map(o=>o.name).join("، ")+" · "+WHO[fresh[0].by];
+      if(notifState()==="granted")showNote(msg).catch(()=>{});
+      toast(msg,"شوف",()=>{close();tab="orders";render()});try{navigator.vibrate?.(200)}catch(e){}}}
+  else{const last=Number(ls.get("mz_seen"))||0,miss=orders().filter(o=>o.status==="new"&&o.by!==me&&o.at>last);
+    if(last&&miss.length)setTimeout(()=>toast("وصلك "+ar(miss.length)+" طلب جديد","شوف",()=>{tab="orders";render()}),400)}
+  ls.set("mz_seen",Date.now());seen=now;
+}
+const banner=m=>{$("banner").textContent=m||"";$("banner").hidden=!m};
+const readCfg=text=>{const c={};for(const k of ["apiKey","authDomain","projectId","storageBucket","messagingSenderId","appId"]){const m=text.match(new RegExp(k+"[\"']?\\s*:\\s*[\"']([^\"']+)[\"']"));if(m)c[k]=m[1]}return c.apiKey&&c.projectId?c:null};
+function link(){
+  let c=null,k="";
+  const p=new URLSearchParams(location.hash.slice(1));
+  try{if(p.get("c")){c=JSON.parse(atob(p.get("c")));k=p.get("k")}}catch(e){}
+  if(!c||!k)try{const s=JSON.parse(ls.get("mz_link"));c=s.c;k=s.k}catch(e){}
+  if(!c||!c.projectId||!/^[A-Za-z0-9]{20,}$/.test(k||""))return null;
+  ls.set("mz_link",JSON.stringify({c,k}));
+  history.replaceState(null,"","#c="+encodeURIComponent(btoa(JSON.stringify(c)))+"&k="+k);
+  return {c,k};
+}
+function setup(){
+  document.querySelector("nav").hidden=true;$("tools").innerHTML="";
+  $("main").innerHTML=`<form class="stack" id="setup"><h2 class="h2" style="margin:0">ربط المزامنة (مرة وحدة)</h2><p class="sub">إذا زوجك أو زوجتك سبق وربط التطبيق، لا تعبي شي هنا. افتح رابط الدعوة اللي وصلك.</p><textarea class="field" id="cfg" dir="ltr" placeholder="const firebaseConfig = { ... }" aria-label="إعدادات Firebase"></textarea><button class="btn">ربط</button></form>`;
+}
+function share(){
+  const url=location.href;
+  sheet({t:"share"},head("دعوة الطرف الثاني")+`<p class="sub">أرسل هذا الرابط لزوجتك فقط. أي شخص معه الرابط يقدر يشوف ويعدل.</p><textarea class="field" id="inv" dir="ltr" readonly>${esc(url)}</textarea><div class="acts"><button class="btn" data-a="sendLink">إرسال الرابط</button></div>`);
+}
+async function sendLink(){
+  try{if(navigator.share){await navigator.share({title:"منزلي",url:location.href});return}}catch(e){return}
+  try{await navigator.clipboard.writeText(location.href);toast("انتسخ الرابط")}catch(e){$("inv").select();toast("انسخ الرابط من المربع")}
+}
+A.share=share;A.sendLink=sendLink;
+async function start(){
+  const L=link();if(!L){setup();return}
+  render();
+  if(!window.firebase){banner("ما تحمل الاتصال. تأكد من النت وأعد فتح التطبيق.");return}
+  firebase.initializeApp(L.c);
+  const fs=firebase.firestore(),root="families/"+L.k+"/";
+  // الكتابة تنحفظ محلياً فوراً وترتفع لما يرجع النت
+  const soon=p=>Promise.race([p,new Promise(r=>setTimeout(r,3000))]);
+  db={doc:p=>({set:d=>soon(fs.doc(root+p).set(d)),delete:()=>soon(fs.doc(root+p).delete())})};
+  const got=new Set();
+  const timer=setTimeout(()=>banner("ما قدرنا نوصل للبيانات. تأكد من النت ومن إعدادات Firebase."),10000);
+  for(const c of Object.keys(store))fs.collection(root+c).onSnapshot({includeMetadataChanges:true},s=>{
+    store[c]={};s.docs.forEach(x=>store[c][x.id]={...x.data(),id:x.id});
+    if(!s.metadata.fromCache){got.add(c);if(got.size===Object.keys(store).length){ready=true;clearTimeout(timer);banner("")}if(c==="orders")notify()}
+    render();
+  },e=>{clearTimeout(timer);banner(e.code==="permission-denied"?"قاعدة البيانات رافضة. تأكد من قواعد Firestore.":"انقطعت المزامنة. أعد فتح التطبيق.")});
+}
+document.addEventListener("submit",e=>{
+  if(e.target.id!=="setup")return;e.preventDefault();e.stopImmediatePropagation();
+  const c=readCfg($("cfg").value);if(!c){toast("الإعدادات ناقصة. انسخ مربع firebaseConfig كامل.");return}
+  const abc="abcdefghijkmnpqrstuvwxyz23456789",k=Array.from(crypto.getRandomValues(new Uint8Array(24)),n=>abc[n%32]).join("");
+  ls.set("mz_link",JSON.stringify({c,k}));location.hash="c="+encodeURIComponent(btoa(JSON.stringify(c)))+"&k="+k;location.reload();
+},true);
+/* ---------- أقسام السوق ---------- */
+const SECTIONS={veg:"🥬 الخضار والفواكه",meat:"🍗 اللحوم والدواجن",dairy:"🥛 الألبان والبيض",grocery:"📦 المواد الغذائية",spice:"🌶️ البهارات",coffee:"☕ القهوة والشاي",bakery:"🍞 المخبوزات",drink:"🧃 المشروبات",snack:"🍫 التسالي",clean:"🧽 التنظيف والغسيل",paper:"🧻 الورقيات والبلاستيك",care:"🧴 العناية الشخصية",baby:"🍼 الأطفال",pharma:"💊 الصيدلية",misc:"🛒 متنوع"};
+const CAT_SEC={veg:"veg",fruit:"veg",meat:"meat",fridge:"dairy",kitchen:"grocery",store:"grocery",cans:"grocery",spice:"spice",coffee:"coffee",bakery:"bakery",drink:"drink",snack:"snack",clean:"clean",laundry:"clean",care:"care",baby:"baby",pharma:"pharma",home:"misc"};
+const GUESS=[["paper","مناديل|قصدير|ورق زبدة|أكياس|سفرة|ورق حمام|أكواب|صحون|ملاعق"],["baby","حفاض|أطفال|رضاع"],["clean","منظف|مسحوق|كلور|مبيض|صابون|إسفنج|مطهر|جلي|منعم"],["care","شامبو|معجون أسنان|بلسم|مزيل عرق|كريم ترطيب|حلاقة"],["pharma","بنادول|دواء|لصقات|خافض|فيتامين"],["grocery","معجون|صلصة|معلب|زيت|^مرق|مكعبات"],["spice","بهارات|كمون|هيل|قرفة|لومي|كركم|زعفران|فلفل أسود|ملح|بابريكا|قرنفل|ورق غار"],["dairy","حليب|لبن|زبادي|جبن|قشطة|بيض|زبدة|كريمة"],["meat","دجاج|لحم|كبدة|سمك|ربيان|ريش|كفتة|هامور|برجر"],["veg","طماطم|بصل|ثوم|بطاطس|جزر|خيار|كوسا|كوسة|باذنجان|فلفل|بقدونس|كزبرة|نعناع|ليمون|خس|قرع|بامية|ملوخية|فطر|موز|تفاح|برتقال|تمر|خضار|كراث"],["bakery","خبز|توست|تورتيلا|عجينة|رقائق|خميرة"],["coffee","قهوة|شاي"],["drink","عصير|مشروب|ماء|مياه"],["grocery","رز|مكرونة|دقيق|سكر|عدس|حمص|فول|تونة|شوفان|جريش|شعيرية|طحينة|عسل|سمن|خل|نودلز"]];
+function secOf(o){
+  if(SECTIONS[o.sec])return o.sec;
+  if(/^(حليب|لبن)/.test(o.name)&&!/مكثف/.test(o.name))return "dairy";
+  const x=items().find(i=>i.id===o.id)||items().find(i=>i.name===o.name);
+  if(x){if(/مناديل|قصدير|ورق زبدة|أكياس|سفرة|ورق حمام|أكواب|صحون|ملاعق/.test(x.name))return "paper";if(CAT_SEC[x.cat]&&x.cat!=="home")return CAT_SEC[x.cat]}
+  const g=GUESS.find(([,re])=>new RegExp(re).test(o.name));return g?g[0]:"misc";
+}
+let sec="all";
+const orderRow=o=>{const x=items().find(i=>i.id===o.id),done=o.status==="done",next=ST[o.status]?.[1];
+  return `<div class="row"><span class="ico">${emoji(x||{name:o.name,cat:""})}${img(x?.photo)}</span><button class="grow" data-a="order" data-id="${esc(o.id)}"><span class="name" style="${done?"text-decoration:line-through;opacity:.6":""}">${esc(o.name)}${o.qty?" × "+esc(o.qty):""}</span><br><span class="sub">${o.status==="buying"?"🛒 جاري الشراء · ":""}${o.by?"من "+esc(WHO[o.by]||"")+" · ":""}${new Date(o.at).toLocaleString("ar-SA-u-ca-gregory",{weekday:"short",hour:"numeric",minute:"2-digit"})}</span>${o.note?`<br><span class="note">${esc(o.note)}</span>`:""}</button>${next?`<button class="btn sm ${o.status==="buying"?"":"ghost"}" data-a="next" data-id="${esc(o.id)}">${next}</button>`:""}</div>`};
+function renderOrders(){
+  const all=sorted(),open_=all.filter(o=>o.status!=="done"),done=all.filter(o=>o.status==="done"&&(sec==="all"||secOf(o)===sec));
+  const by={};open_.forEach(o=>(by[secOf(o)]||=[]).push(o));
+  if(sec!=="all"&&!by[sec]&&!done.length)sec="all";
+  const c=$("chips");if(c)c.innerHTML=[["all","الكل",open_.length],...Object.entries(SECTIONS).filter(([k])=>by[k]).map(([k,v])=>[k,v,by[k].length])].map(([k,v,n])=>`<button class="chip ${k===sec?"on":""}" data-a="sec" data-id="${k}">${v} (${ar(n)})</button>`).join("");
+  const groups=Object.entries(SECTIONS).filter(([k])=>by[k]&&(sec==="all"||sec===k)).map(([k,v])=>`<h2 class="h2"><span>${v}</span><span class="sub">${ar(by[k].length)}</span></h2><div class="list">${by[k].map(orderRow).join("")}</div>`).join("");
+  $("main").innerHTML=(groups+(done.length?`<h2 class="h2">تم (${ar(done.length)})<button class="btn sm ghost" data-a="clear">مسح المنتهي</button></h2><div class="list">${done.map(orderRow).join("")}</div>`:""))||`<div class="empty">ما فيه طلبات.<br>اضغط «اطلب» عند أي غرض ويظهر هنا على الجهازين.</div>`;
+}
+
+/* ---------- الذكاء الاصطناعي (Gemini) ---------- */
+const aiKey=()=>store.settings.ai?.key||"";
+async function gemini(system,contents,json){
+  let last="";
+  for(const m of ["gemini-flash-latest","gemini-3.8-flash","gemini-3.5-flash-lite"]){
+    const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),45000);
+    try{
+      const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`,{method:"POST",signal:ctl.signal,headers:{"Content-Type":"application/json","x-goog-api-key":aiKey()},body:JSON.stringify({systemInstruction:{parts:[{text:system}]},contents,...(json?{generationConfig:{responseMimeType:"application/json"}}:{})})});
+      const j=await r.json().catch(()=>({}));
+      if(r.ok){const text=(j.candidates?.[0]?.content?.parts||[]).filter(p=>!p.thought).map(p=>p.text||"").join("");if(text)return text;last="رد فاضي";continue}
+      last=r.status+" "+(j.error?.message||"");
+      if(r.status===401||r.status===403||/API key/i.test(last))break;
+    }catch(e){last="تعذر الاتصال"}finally{clearTimeout(t)}
+  }
+  throw new Error(last);
+}
+const aiError=e=>/401|403|API key/i.test(e.message)?"المفتاح ما اشتغل. أنشئ مفتاح جديد والصقه.":/429/.test(e.message)?"خلص الحد المجاني مؤقتاً. جرّب بعد شوي.":"ما قدرت أوصل للذكاء الاصطناعي. جرّب مرة ثانية.";
+
+/* ---------- مقترحات العشاء ---------- */
+const dayKey=i=>{const d=new Date();d.setDate(d.getDate()+i);return d.toLocaleDateString("en-CA")};
+const dayName=(k,i)=>i===0?"اليوم":i===1?"بكرة":new Date(k+"T12:00").toLocaleDateString("ar-SA-u-ca-gregory",{weekday:"long",day:"numeric",month:"numeric"});
+const protein=m=>{const t=m.name+" "+m.ing.join(" ");return /سمك|ربيان|تونة|صيادية/.test(m.name)?"fish":/دجاج/.test(t)?"chicken":/لحم|كبدة|كفتة|ريش/.test(t)?"meat":/بيض/.test(m.name+m.ing[0])?"egg":"veg"};
+const family=m=>/مكرونة|لازانيا|شعيرية|ماك|إندومي/.test(m.name)?"pasta":m.cat;
+const differ=(a,b)=>a&&b&&a.id!==b.id&&family(a)!==family(b)&&protein(a)!==protein(b);
+const dinners=()=>meals().filter(m=>String(m.t||"a").includes("a"));
+const getMeal=id=>meals().find(m=>m.id===id);
+function usedNear(i){const u=new Set();for(let d=i-6;d<=i+6;d++){if(d===i)continue;const p=store.plan[dayKey(d)];if(p){u.add(p.a);u.add(p.b)}}return u}
+const pickOne=l=>l[Math.random()*l.length|0];
+function localPair(i,avoid){
+  const used=usedNear(i),all=dinners();let pool=all.filter(m=>!used.has(m.id)&&!avoid?.has(m.id));if(pool.length<6)pool=all;
+  const a=pickOne(pool),b=pickOne(pool.filter(m=>differ(a,m)))||pickOne(all.filter(m=>differ(a,m)));
+  return a&&b?{a:a.id,b:b.id}:null;
+}
+let planning=false;
+async function makePlan(replace){
+  if(planning||!ready)return;planning=true;render();
+  try{
+    const days=Array.from({length:14},(_,i)=>i).filter(i=>{const p=store.plan[dayKey(i)];return replace||!p||!getMeal(p.a)||!getMeal(p.b)});
+    let ai={};
+    if(aiKey()&&days.length){
+      try{
+        const list=dinners().map(m=>`${m.id}|${m.name}|${m.cat}`).join("\n"),recent=[-3,-2,-1].map(d=>store.plan[dayKey(d)]).filter(Boolean).flatMap(p=>[p.a,p.b]).join(",");
+        const out=JSON.parse(await gemini("أنت مخطط وجبات لعائلة سعودية. أرجع JSON فقط.",[{role:"user",parts:[{text:`رتب مقترحين عشاء لكل يوم من هذي التواريخ: ${days.map(dayKey).join(",")}\nالشروط: المقترحين مختلفين تماماً (النوع والبروتين)، بدون تكرار خلال أسبوع، وراعِ نهاية الأسبوع (الخميس والجمعة) بأكلات أدسم. تجنب: ${recent}\nاستخدم المعرفات من القائمة فقط.\nالشكل: [{"date":"YYYY-MM-DD","a":"id","b":"id"}]\n${list}`}]}],true));
+        for(const r of out)ai[r.date]=r;
+      }catch(e){toast(aiError(e)+" رتبتها بدون ذكاء.")}
+    }
+    for(const i of days){const k=dayKey(i),r=ai[k];
+      const d=r&&differ(getMeal(r.a),getMeal(r.b))?{a:r.a,b:r.b,ai:true}:localPair(i);
+      if(d)await save("plan",k,d)}
+  }finally{planning=false;render()}
+}
+let planTried=false;
+function autoPlan(){
+  if(planTried||!ready)return;
+  if(Array.from({length:7},(_,i)=>store.plan[dayKey(i)]).every(Boolean))return;
+  planTried=true;setTimeout(()=>makePlan(false),300);
+}
+const sugg=(k,slot,id)=>{const m=getMeal(id);if(!m)return"";const p=store.plan[k];
+  return `<div class="meal"><button data-a="meal" data-id="${esc(m.id)}" style="text-align:right">${pic(m)}<span class="txt" style="display:block"><span class="name">${p.pick===slot?"✅ ":""}${esc(m.name)}</span></span></button><div style="display:flex;gap:6px;padding:0 10px 10px"><button class="btn sm ${p.pick===slot?"":"ghost"}" data-a="pick" data-id="${k}:${slot}">${p.pick===slot?"اخترناه":"اختر"}</button><button class="btn sm ghost" data-a="swap" data-id="${k}:${slot}">غيّره</button></div></div>`};
+function todayCard(){
+  const k=dayKey(0),p=store.plan[k];
+  return `<h2 class="h2"><span>مقترح عشاء اليوم${p?.ai?" ✨":""}</span><button class="btn sm ghost" data-a="schedule">جدول الأيام</button></h2>`+(p?`<div class="grid">${sugg(k,"a",p.a)}${sugg(k,"b",p.b)}</div>`:`<p class="sub">${planning?"جاري ترتيب المقترحات...":"ما تجهزت المقترحات بعد."}</p>`)+`<h2 class="h2">كل الأكلات</h2>`;
+}
+function scheduleSheet(){
+  sheet({t:"plan"},head("جدول العشاء")+`<p class="sub">${aiKey()?"الجدولة بالذكاء الاصطناعي ✨":"جدولة تلقائية. فعّل الذكاء من تبويب «استشارة»."}</p><div class="acts"><button class="btn" data-a="replan">${planning?"جاري الترتيب...":"رتّب ١٤ يوم من جديد"}</button></div>`+Array.from({length:14},(_,i)=>{const k=dayKey(i),p=store.plan[k];if(!p)return"";return `<h3 class="h2">${dayName(k,i)}</h3><div class="list">${["a","b"].map(s=>{const m=getMeal(p[s]);return m?`<div class="row"><button class="grow" data-a="meal" data-id="${esc(m.id)}"><span class="name">${p.pick===s?"✅ ":""}${esc(m.name)}</span><br><span class="sub">${esc(m.cat)}</span></button><button class="btn sm ghost" data-a="swap" data-id="${k}:${s}">غيّره</button></div>`:""}).join("")}</div>`}).join(""));
+}
+
+/* ---------- الاستشارة ---------- */
+let chat=[],thinking=false;
+const QUICK=["وش نتعشى الليلة؟","أكلة سريعة بالبيض والطماطم","رتب لي ميزانية مقاضي أسبوع","بديل للقشطة في الوصفات"];
+function renderAI(){
+  if(!aiKey()){$("main").innerHTML=`<div class="stack" style="margin-top:12px"><h2 class="h2" style="margin:0">تفعيل الذكاء الاصطناعي (مجاني، مرة وحدة)</h2><p class="sub">١. افتح صفحة المفاتيح بالزر وسجّل بحساب قوقل.<br>٢. اضغط Create API key وانسخ المفتاح.<br>٣. الصقه فوق واضغط «حفظ». يشتغل على الجوالين.</p><a class="btn ghost" style="text-decoration:none;text-align:center" target="_blank" rel="noopener" href="https://aistudio.google.com/apikey">افتح صفحة المفاتيح</a><p class="sub">في الخطة المجانية ممكن تستخدم قوقل محادثاتكم لتحسين خدماتها، فلا تكتبون معلومات حساسة.</p></div>`;return}
+  $("main").innerHTML=(chat.length?chat.map(c=>`<div class="list" style="padding:12px 14px;white-space:pre-wrap;${c.role==="user"?"background:var(--soft);margin-inline-start:40px":""}">${esc(c.text)}</div>`).join(""):`<p class="sub" style="margin-top:12px">اسأل عن الأكل، المقادير، التدبير والمقاضي.</p><div class="acts">${QUICK.map(q=>`<button class="btn ghost sm" data-a="quick" data-id="${q}">${q}</button>`).join("")}</div>`)+(thinking?`<p class="sub">يفكر...</p>`:chat.length?`<div class="acts"><button class="btn ghost sm" data-a="newChat">محادثة جديدة</button></div>`:"");
+}
+async function ask(q){
+  if(thinking||!q)return false;
+  chat.push({role:"user",text:q});thinking=true;render();window.scrollTo(0,document.body.scrollHeight);
+  const ctx=`أنت مستشار منزلي لعائلة سعودية. أجب بالعربية باختصار ووضوح وبدون تنسيق ماركداون. اذكر أن الأسعار تقديرية. أكلات التطبيق: ${meals().map(m=>m.name).join("، ")}. الطلبات الحالية: ${orders().filter(o=>o.status!=="done").map(o=>o.name).join("، ")||"لا يوجد"}.`;
+  try{const t=await gemini(ctx,chat.slice(-10).map(c=>({role:c.role,parts:[{text:c.text}]})));chat.push({role:"model",text:t.replace(/\*\*/g,"")})}
+  catch(e){chat.pop();toast(aiError(e));thinking=false;render();return false}
+  thinking=false;render();return true;
+}
+
+/* ---------- الإشعارات ---------- */
+const notifState=()=>!("Notification" in window)||!("serviceWorker" in navigator)?"unsupported":Notification.permission;
+async function swReady(){
+  const r=await fetch("sw.js",{cache:"no-store"});if(!r.ok)throw new Error("nosw");
+  await navigator.serviceWorker.register("sw.js");return navigator.serviceWorker.ready;
+}
+async function showNote(body){const r=await swReady();await r.showNotification("منزلي",{body,tag:"mz-order",renotify:true,vibrate:[200,100,200]})}
+async function notifSheet(){
+  const s=notifState();
+  let sw=true;if(s!=="unsupported")try{const r=await fetch("sw.js",{cache:"no-store"});sw=r.ok}catch(e){sw=false}
+  const msg={unsupported:"هذا المتصفح ما يدعم الإشعارات. افتح الرابط من Chrome. في آيفون لازم تضيفه للشاشة الرئيسية أول.",default:"الإشعارات غير مفعلة. اضغط «تفعيل» ثم «سماح».",denied:"الإشعارات محظورة. في Chrome اضغط الأيقونة اللي يسار العنوان، ثم الأذونات، ثم الإشعارات، واختر سماح. وتأكد من إعدادات الجوال أن إشعارات Chrome شغالة.",granted:"الإشعارات مفعلة على هذا الجهاز ✅"}[s];
+  sheet({t:"notif"},head("الإشعارات")+`<p>${msg}</p>${sw?"":`<p class="note">ملف sw.js مو موجود في GitHub. ارفعه بنفس الاسم جنب index.html.</p>`}<div class="acts">${s==="default"?`<button class="btn" data-a="allow">تفعيل</button>`:""}${s==="granted"?`<button class="btn" data-a="testNote">جرّب إشعار</button>`:""}</div><p class="sub" style="margin-top:12px">الإشعار يوصل والتطبيق مفتوح أو بالخلفية. إذا أقفلته تماماً أو طوّل بالخلفية ما يوصل.</p>`);
+}
+Object.assign(A,{
+  sec(id){sec=id;render()},
+  schedule:scheduleSheet,
+  async replan(){const p=makePlan(true);scheduleSheet();await p;if(open?.t==="plan")scheduleSheet()},
+  async pick(id){const [k,s]=id.split(":"),p=store.plan[k];await save("plan",k,{...p,pick:p.pick===s?"":s})},
+  async swap(id){const [k,s]=id.split(":"),p=store.plan[k],other=getMeal(p[s==="a"?"b":"a"]),used=usedNear(Math.max(0,Array.from({length:14},(_,i)=>dayKey(i)).indexOf(k)));
+    const pool=dinners().filter(m=>m.id!==p[s]&&(!other||differ(other,m))),m=pickOne(pool.filter(x=>!used.has(x.id)))||pickOne(pool);
+    if(m){await save("plan",k,{...p,[s]:m.id,pick:p.pick===s?"":p.pick||""});if(open?.t==="plan")scheduleSheet()}},
+  quick(q){ask(q)},
+  newChat(){chat=[];render()},
+  async delKey(){await save("settings","ai",null)},
+  notif:notifSheet,
+  async allow(){try{await Notification.requestPermission()}catch(e){}await notifSheet();if(notifState()==="granted")A.testNote()},
+  async testNote(){try{await showNote("تجربة: الإشعارات شغالة ✅");toast("أرسلت إشعار تجربة")}catch(e){toast(e.message==="nosw"?"ارفع ملف sw.js في GitHub":"ما انعرض الإشعار. تأكد من إعدادات الجوال.")}}
+});
+document.addEventListener("submit",async e=>{
+  if(e.target.id==="addKey"){const k=$("key").value.trim();if(k.length<20){toast("المفتاح ناقص");return}
+    if(await save("settings","ai",{key:k})){toast("تم تفعيل الذكاء ✨");planTried=false;makePlan(true)}}
+  if(e.target.id==="askForm"){const i=$("askIn"),q=i.value.trim();i.value="";if(!await ask(q)&&q)i.value=q}
+});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+start();
+if(!me)setTimeout(()=>{if(!me&&!open&&link())whoSheet()},600);
+</script>
+</body>
+</html>
